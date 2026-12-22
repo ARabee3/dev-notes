@@ -67,10 +67,17 @@ createToken("ahmed")
 	}).catch(error => { // (**)
   	alert(`The unknown error has occurred: ${error}`);
   // don't return anything => execution goes the normal way
-	});
-```
+	});```
 
-
+**Promise API**
+- 6 Static Methods in Promise class.
+- **Promise.all** → takes an iterable and returns a new promise	resolves when all listed promises are resolved, ex: fetching several URLs together, a detailed example in Playground.
+- **Promise.allSettled** → just waits for all promises to settle, regardless of the result. The resulting array has:
+  - {status:"fulfilled", value:result} for successful responses,
+  - {status:"rejected", reason:error} for errors.
+- **Promise.race** → similar to Promise.all, but waits only for the first settled promise and gets its result(or error) and any other promise is ignored.
+- **Promise.any** → similar to Promis.race, but waits only for the first fulfilled promise and gets its result
+- **Promise.reolve/reject** → creates a resolved or rejected promise.. rarely used in modern code
 ## Gotchas
 
 - **Forgetting `return` inside `{ }`.** The next `.then` gets `undefined` and runs too early. `x => save(x)` returns by itself, `x => { save(x) }` doesn't.
@@ -101,6 +108,8 @@ console.log("C");
 - `.finally` receives no value. It passes the result (or error) through to the next step.
 - Nesting `.then` inside `.then` works, but it brings back callback hell. Return the promise and keep the chain flat.
 
+- if one promise rejects Promise.all immediately rejects, the other promises results are ignored, but they will keep executing.
+- What if all promises are rejected in Promise.any()? the returned promise is rejected with AggregateError – a special error object that stores all promise errors in its errors property.
 ## Interview questions
 
 <details><summary>Q1: Why can we chain <code>.then</code> calls?</summary>
