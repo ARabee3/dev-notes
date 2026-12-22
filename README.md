@@ -1,37 +1,39 @@
 # dev-notes
 
-My learning notes while getting back into full-stack work (Node/NestJS + React/Next.js, PostgreSQL, AWS).
-I write everything in my own words, mostly as questions I can quiz myself on.
+Notes for my 14-day comeback sprint (Mon Dec 21 2026 – Sun Jan 3 2027).
+Full plan: [14-Day Comeback Sprint](https://claude.ai/artifact/7FwM5F5L6VTRY7yunhq6v1) · short version: [`PLAN.md`](PLAN.md)
 
-## Structure
+## The only files I use every day
 
-| Folder | What goes there |
+| File | What it's for |
 | --- | --- |
-| `log/` | One file per day: `YYYY-MM-DD.md`, made with `./scripts/today.sh` |
-| `topics/<area>/` | One short note per concept, e.g. `topics/sql/isolation-levels.md` |
-| `dsa/` | One file per problem: approach, complexity, TypeScript solution |
-| `interview/` | Questions I answered badly + my improved answers, CV stories, checkpoint results |
-| `templates/` | Templates for each kind of note |
-| `scripts/` | Helpers to create notes from templates |
+| `PLAN.md` | What each of the 14 days covers |
+| `_map.md` | Interview essentials checklist + my **shaky list** for spaced review |
+| `log/YYYY-MM-DD.md` | Today's log, made by `./scripts/today.sh` (pulls today's row from `PLAN.md`) |
+| `dsa/` | One note per problem |
+| `topics/<area>/` | One short note per concept I had to study (only gaps, not everything) |
+| `interview/` | Questions I answered badly, CV stories, checkpoint results |
 
-## Daily use
+## Commands
 
 ```bash
-./scripts/today.sh                          # create/open today's log
-./scripts/note.sh sql isolation-levels      # new topic note in topics/sql/
-./scripts/dsa.sh two-sum easy               # new DSA problem note
+./scripts/today.sh                              # today's log, with today's plan filled in
+./scripts/dsa.sh two-sum easy arrays-hashing    # DSA note: slug, difficulty, pattern
+./scripts/note.sh javascript event-loop         # topic note in topics/javascript/
+git add -A && git commit -m "day $(date +%F)" && git push   # every evening
 ```
+
+## How I study a topic
+
+1. **Quiz first** (10 min, no notes). Mark each item in `_map.md`: known / shaky / new.
+2. **Read only the gaps.** Skip what I got right.
+3. **Rebuild from memory**, then compare with the source.
+4. **Say it out loud** in under 2 minutes. Stuck = gap.
+5. **Shaky items** go in the shaky list in `_map.md` with a one-line note. Re-test them each morning.
 
 ## Rules
 
-1. Close the source before writing a note. Own words only — never paste docs.
-2. Write questions, not statements. "When does an index slow writes?" beats "Indexes slow writes".
-3. One concept per note. Longer than one screen → split it.
-4. Every mistake I make goes in the note's **Gotchas**.
-5. Commit every evening: `git add -A && git commit -m "log: $(date +%F)" && git push`.
-
-## Review routine
-
-- **Every evening:** answer yesterday's note questions without looking (5 min).
-- **Friday:** answer the whole week's questions; misses go to `interview/questions.md`.
-- **Sunday:** give the week's notes to an AI and ask for 15 hard questions on them.
+- Mornings (DSA + main topic): no AI, autocomplete off.
+- Build block: AI is fine, but I must be able to explain every line.
+- A topic note only when I had a real gap. Own words, questions not statements, one screen max.
+- A day that runs over: cut the build block, never DSA or the main topic.

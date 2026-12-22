@@ -1,28 +1,21 @@
-# {{DATE}} — Week {{WEEK}}
+# {{DATE}} — Day {{DAY}} of 14
 
-## Plan for today
--
+## Today's plan
+{{PLAN}}
 
-## Log (5 lines)
-- **Built:**
-- **Learned:**
+## Blocks
+- [ ] 1. DSA: re-test shaky list, then 2–3 problems (no AI)
+- [ ] 2. Main topic: quiz first → gaps → rebuild from memory (no AI)
+- [ ] 3. Build: HireTrack slice committed (can explain every line)
+- [ ] 4. Fundamentals block (no AI)
+- [ ] 5. Career: 5 questions out loud · applications · notes · commit
+
+## Log
 - **Got stuck on:**
-- **AI helped with:**
+- **Added to shaky list:**
 - **Tomorrow first thing:**
 
-## Checklist
-- [ ] 1–2 DSA problems in TypeScript, no AI
-- [ ] SQL drill: 2–3 problems
-- [ ] Morning topic learned and written by hand, autocomplete off
-- [ ] Afternoon capstone feature built and committed
-- [ ] AI used as reviewer, not author
-- [ ] Job hunt hour (from week 2)
-- [ ] Frontend session (weeks 1–2)
-- [ ] 3–5 interview questions answered out loud
-- [ ] Notes written + yesterday's questions reviewed
-
 ## Numbers
-- DSA solved today: 
-- SQL solved today: 
-- Applications sent today: 
-- Hours of focused work: 
+- DSA solved:
+- Applications sent:
+- Focused hours:

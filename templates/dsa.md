@@ -1,8 +1,7 @@
 # {{TITLE}}
 
-> Difficulty: {{LEVEL}} · Date: {{DATE}} · Link: 
-> Pattern: (two pointers / sliding window / BFS / DP / ...)
-> Time taken: __ min · Solved without hints: yes / no
+> {{LEVEL}} · Pattern: {{PATTERN}} · {{DATE}} · Link:
+> Time: __ min · Without hints: yes / no
 
 ## Approach (in words, before coding)
 
@@ -11,10 +10,10 @@
 - Time: O()
 - Space: O()
 
-## Solution (TypeScript, strict)
+## Solution (TypeScript)
 ```ts
 
 ```
 
-## What I missed / would do faster next time
+## What I missed
 -

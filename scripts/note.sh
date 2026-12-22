@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # New topic note: ./scripts/note.sh <area> <slug>
-# Example: ./scripts/note.sh sql isolation-levels  ->  topics/sql/isolation-levels.md
+# Example: ./scripts/note.sh os deadlocks  ->  topics/os/deadlocks.md
+# Only write a note for a real gap (something the quiz showed I didn't know).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 

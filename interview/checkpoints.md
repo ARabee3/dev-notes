@@ -1,19 +1,14 @@
-# Sunday checkpoints
+# Checkpoints
 
-Timed, no AI, docs allowed. Record honestly; falling numbers are the proof of progress.
+Timed, no AI, docs allowed. Record honestly.
 
-| Checkpoint | Date | Task | Time limit | Time taken | Things I had to look up | Finished? |
+| Checkpoint | Date | Task | Limit | Time taken | Had to look up | Finished? |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-06 | Express + TS Notes API on raw SQL + 10 SQL problems | 3 h |  |  |  |
-| 2 | 2026-12-13 | NestJS "Interviews" module end-to-end + Prisma vs raw SQL query | 2.5 h |  |  |  |
-| 3 | 2026-12-21 | Next.js app on the deployed API + AWS diagram from memory | 2 h |  |  |  |
-| Final | 2026-12-27 | Schema + NestJS API + Next.js page + Dockerfile + 5 hard SQL | 4 h |  |  |  |
+| Day 7 | 2026-12-27 | 3 DSA problems + written test: JS/TS, SQL, OS | 2 h + 1.5 h |  |  |  |
+| Day 14 | 2027-01-03 | Full mock: 2 DSA, technical round, system design out loud, 4 project walkthroughs | 4 h |  |  |  |
 
-## Notes after each checkpoint
-### Checkpoint 1
+## Notes after Day 7
 
-### Checkpoint 2
 
-### Checkpoint 3
+## Notes after Day 14
 
-### Final

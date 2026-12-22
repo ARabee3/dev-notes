@@ -36,6 +36,16 @@ Say each one out loud before calling it done.
 
 **A trade-off I made:**
 
+## HireTrack (sprint project: Express → NestJS, Next.js, .NET, Angular, Laravel slices, AWS)
+**2-minute explanation:**
+
+**Likely follow-ups:**
+1. Why did you build the same API in several stacks, and what differed?
+2. How is auth done, and how do refresh tokens work?
+3. How is it deployed on AWS, and what would you change at 10x traffic?
+
+**A trade-off I made:**
+
 ---
 
 ## Behavioral stories (STAR: Situation, Task, Action, Result)
@@ -50,4 +60,6 @@ Say each one out loud before calling it done.
 
 ### How I use AI in my work
 
-### Why I moved from .NET to Node.js
+### The gap: military service, and how I got back up to speed
+
+### Why I moved from .NET to Node.js (and why I can still work in .NET)
