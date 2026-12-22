@@ -45,6 +45,31 @@ createToken("ahmed")
   .then((id) => console.log("saved row", id)) // saved row 1
   .catch((err) => console.log(err.message)); // catches any step above
 ```
+**Error Handling**
+- We can use .catch() and it is doesn’t have to be immediate it can appear after .then
+- the most common place to put it is the latest in the chain
+- it works with the same methodology of the normal error handling (multiple try/single catch to handle errors in all of them)
+- Errors can re-thrown if we just won’t handle them ex:
+- ```js
+	new Promise((resolve, reject) => {
+  		throw new Error("Whoops!");
+	}).catch(function(error) { // (*)
+
+  	if (error instanceof URIError) {
+    	// handle it
+  	} else {
+    	alert("Can't handle such error");
+    	throw error; // throwing this or another 							error jumps to the next catch
+  	}
+
+	}).then(function() {
+  	/* doesn't run here */
+	}).catch(error => { // (**)
+  	alert(`The unknown error has occurred: ${error}`);
+  // don't return anything => execution goes the normal way
+	});
+```
+
 
 ## Gotchas
 
@@ -106,3 +131,4 @@ A: `undefined`, because the arrow function has `{ }` and no `return`.
 
 - https://javascript.info/promise-basics
 - https://javascript.info/promise-chaining
+- https://javascript.info/promise-error-handling
