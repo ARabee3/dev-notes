@@ -12,8 +12,8 @@ Quiz first; anything I miss goes in the shaky list below.
 ---
 
 ## JavaScript
-- [ ] Event loop: call stack, microtask vs macrotask queues, predicting output order
-- [ ] Promises: chaining, `all` / `allSettled` / `race` / `any`, async error handling
+- [x] Event loop: call stack, microtask vs macrotask queues, predicting output order
+- [x] Promises: chaining, `all` / `allSettled` / `race` / `any`, async error handling
 - [ ] Closures: practical uses, the loop + `var` bug, memory leaks
 - [ ] `this`: the four binding rules, arrow functions, `bind` / `call` / `apply`
 - [ ] Prototype chain, `class` as syntax over prototypes, inheritance
