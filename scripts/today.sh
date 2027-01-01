@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 
 TODAY=$(date +%F)
 FILE="log/$TODAY.md"
-START="2026-12-21"   # Day 1 of the 14-day sprint
+START="2027-01-01"   # Day 1 of the 14-day sprint
 
 to_epoch() {
   if date -j -f "%Y-%m-%d" "$1" +%s >/dev/null 2>&1; then
